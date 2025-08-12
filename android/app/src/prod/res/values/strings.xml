@@ -1,3 +1,4 @@
 <resources>
-    <string name="app_name">wl-prod</string>
+    <string name="app_name">WLSample</string>
+    <string name="app_prod">WLSample</string>
 </resources>

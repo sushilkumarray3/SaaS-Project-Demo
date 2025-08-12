@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">WLSample</string>
+    <string name="app_dev">App_dev</string>
 </resources>

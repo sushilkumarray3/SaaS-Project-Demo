@@ -1,3 +1,4 @@
 <resources>
-    <string name="app_name">wl-qa</string>
+    <string name="app_name">WLSample QA</string>
+    <string name="app_qa">WLSample</string>
 </resources>
